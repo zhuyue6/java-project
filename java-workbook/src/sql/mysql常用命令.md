@@ -20,6 +20,7 @@
   -- PRIMARY 主键
   -- auto_increment 自增id
   -- unique 唯一键
+  -- key 索引键 B+树索引加速
   -- not null 不能为空
   -- default 默认值
   -- CURRENT_TIMESTAMP 当前时间

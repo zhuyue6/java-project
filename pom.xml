@@ -37,11 +37,11 @@
     <!-- 【2. 修改这里】属性配置：指定 Java 版本 -->
     <properties>
         <!-- 源代码使用的 JDK 版本 → 你是 JDK 26 -->
-        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.source>21</maven.compiler.source>
         <!-- 编译后目标 JDK 版本 → 你是 JDK 26 -->
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.target>21</maven.compiler.target>
         <!-- release：真正控制编译兼容的 JDK 版本（JDK 9+ 必须加） -->
-        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
         <!-- 编码格式 UTF-8，解决中文乱码 -->
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.encoding>UTF-8</maven.compiler.encoding>
@@ -52,7 +52,7 @@
     <parent> 
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.2.0</version>
+        <version>4.2.0</version>
         <!-- 去本地 Maven 仓库 / 远程中央仓库找 parent，不从本地路径找 -->
         <relativePath/>
     </parent>

@@ -14,9 +14,9 @@
 #   cd clock-in-app/docker && docker compose up -d --build
 
 # ---------- 编译阶段 ----------
-# maven 镜像自带 Maven 3.9.9 和 Temurin JDK 17，和项目的 Java 版本一致。
+# maven 镜像自带 Maven 3.9.9 和 Temurin JDK 21，和项目的 Java 版本一致。
 # AS builder 给这一阶段起名，后面用 --from=builder 取出产物。
-FROM maven:3.9.9-eclipse-temurin-17 AS builder
+FROM maven:3.9.9-eclipse-temurin-21 AS builder
 
 # 容器内的工作目录。后面的 COPY、RUN 都相对这个目录。
 WORKDIR /workspace
@@ -39,7 +39,7 @@ RUN --mount=type=cache,target=/root/.m2 \
 # ---------- 运行阶段 ----------
 # 只带 JRE 的 Ubuntu Jammy 镜像，没有 JDK 和 Maven。
 # 新的 FROM 会丢掉上一阶段的层，只保留下面显式 COPY 进来的文件。
-FROM eclipse-temurin:17-jre-jammy
+FROM eclipse-temurin:21-jre-jammy
 
 # 应用工作目录。日志和上传文件不写在这里，路径见下面两个目录。
 WORKDIR /app

@@ -54,7 +54,7 @@
   // (s1, s2, s3) -> s1.equals(s2, s3)
 
   // 构造器引用 Class::new
-  // ArrayList::new = () -> new ArrayList(a)
+  // ArrayList::new = (a) -> new ArrayList(a)
   // 引用的是构造器，而不是实例对象
 ```
 
